@@ -15,14 +15,14 @@ the length of the array given as input will not exceed 1000 elements
 Solution 
 
 
-class MyClass {
-    public static void longest_improvement(Integer[] grades) {
-        int longest = 0;
-        int current = 0;
-        for (int i = 1; i < grades.length; i++) {
-            current = (grades[i] < grades[i - 1])?0:current + 1;
-            longest = (longest < current)?current:longest;
-        }
-        System.out.println(longest+1);
-    }
-}
+      class MyClass {
+           public static void longest_improvement(Integer[] grades) {
+                            int longest = 0;
+                            int current = 0;
+                              for (int i = 1; i < grades.length; i++) {
+                                   current = (grades[i] < grades[i - 1])?0:current + 1;
+                                   longest = (longest < current)?current:longest;
+                               }
+                                    System.out.println(longest+1);
+                     }
+                }
